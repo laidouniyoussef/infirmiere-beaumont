@@ -430,8 +430,6 @@ Ce projet est la propriété de Mélanie et ne peut être reproduit sans autoris
 ## 🔗 Liens utiles
 
 - [Site en ligne](https://infirmiere-beaumont.com/)
-- [Résumé du projet](./RESUME_PROJET.md)
-- [Guide d'export détaillé](./EXPORT.md)
 - [Documentation Next.js](https://nextjs.org/docs)
 - [Documentation Tailwind CSS](https://tailwindcss.com/docs)
 
